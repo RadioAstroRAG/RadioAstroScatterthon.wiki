@@ -1,6 +1,6 @@
 # Welcome
 
-Dear Scatterthon testers and general users, welcome to the functional specification page!
+Dear Scatterthon Testers and general Users, welcome to the functional specification page!
 
 This page is not a User Manual, rather it is a compilation of functional requirements, grouped by tab names as they are currently present in Scatterthon (pre-release v 1.3.4.26). The page will help set expectations of what should or should not happen when a particular tab is being used, with illustrations used where appropriate. 
 
