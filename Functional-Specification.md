@@ -10,6 +10,7 @@ As you fill in the steps to reproduce the issue, please also remember to include
 
 Before you raise an issue, however, please make sure that:
 * Your OS is among the supported operating systems (Windows 7, 8.0, 8.1, 10)
+* Your .NET Framework is up to date
 * You are running the latest version of Scatterthon
 
 Many thanks for helping us improve Scatterthon, and let's get that meteor data cleansed and standardized - together!
