@@ -6,7 +6,7 @@ This page is not a User Manual, rather it is a compilation of functional require
 
 If you find that anything described here is not functioning the same way on your computer, please [report it as an issue](https://help.github.com/articles/creating-an-issue/).
 
-As you fill in the steps to reproduce the issue, please also remember to [include the appropriate label](https://help.github.com/articles/applying-labels-to-issues-and-pull-requests/). Labels include: "bug", "enhancement", "help wanted" and "question". 
+As you fill in the steps to reproduce the issue, please also remember to [include the appropriate label](https://help.github.com/articles/applying-labels-to-issues-and-pull-requests/): "bug", "enhancement", "help wanted" or "question". 
 
 Before you raise an issue, however, please make sure that:
 * Your OS is among the supported operating systems (Windows 7, 8.0, 8.1, 10)
