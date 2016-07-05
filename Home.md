@@ -6,6 +6,8 @@ Scatterthon is here to help you cleanse your meteor data, classify it into a ran
 
 ![Sample RMOB Screen](https://github.com/RadioAstroRAG/RadioAstroScatterthon/blob/dev/Images/RMOB_Screen.png)
 
+You can download the latest version of the application from our [releases page](https://github.com/RadioAstroRAG/RadioAstroScatterthon/releases).
+
 Once all the technical authoring is done and dusted, this Wiki will contain the following pages:
 * User Manual
 * Functional Specification
