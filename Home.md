@@ -2,7 +2,7 @@
 
 Dear Scatterthon User, welcome to RadioAstroScatterthon Wiki!
 
-Scatterthon is here to help you cleanse your data, classify it and analyse it using RMOB-style colourgramme visualization, similar to the one shown below:
+Scatterthon is here to help you cleanse your meteor data, classify it into a range of events and analyse it using RMOB-style colourgramme visualization, similar to the one shown below:
 
 ![Sample RMOB Screen](https://github.com/RadioAstroRAG/RadioAstroScatterthon/blob/dev/Images/RMOB_Screen.png)
 
