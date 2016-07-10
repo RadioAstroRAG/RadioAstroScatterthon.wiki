@@ -5,7 +5,7 @@ One of the challenges, however, was to identify the corresponding images.
 
 This is based on the **assumption** that the log files for that month have been cleansed and "Meteor trail" classifications have been made for each log file from that month using Scatterthon's "Cleanse" tab.
 
-The steps for achieving the task of identifying a certain number of longest-duration meteor trails are:
+**The steps for achieving the task** of identifying a certain number of longest-duration meteor trails are:
 * Select the appropriate station name in "Config" tab and click "Reload" button.
 
 ![](https://github.com/RadioAstroRAG/RadioAstroScatterthon/blob/dev/Images/Filter/1_Filter_Prep.png)
