@@ -10,6 +10,7 @@ You can download the latest version of the application from our [releases page](
 
 Once all the technical authoring is done and dusted, this Wiki will contain the following pages:
 * User Manual
+* Quick Start
 * Functional Specification
 * How to Report an issue with Scatterthon
 
